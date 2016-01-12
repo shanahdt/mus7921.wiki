@@ -4,3 +4,7 @@ Week 1
 for file in *.krn
 do
 ```
+
+```R
+this <- c(7, 8, 9)
+```
