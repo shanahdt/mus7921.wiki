@@ -1,4 +1,5 @@
 Week 1
 
-`for file in *.krn
-do`
+```shell
+for file in *.krn
+do```
