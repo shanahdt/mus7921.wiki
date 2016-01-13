@@ -7,18 +7,18 @@ Steps to installing Humdrum and Humextra on a windows computer
 * Your version should be listed somewhere on the System Properties window (perhaps under System Type). It should be either 32- or 64-bit
 
 2. Install Cygwin
-	* Go to cygwin.com
-* 	Click Install Cygwin in the directory on the left
-* 	**IMPORTANT** Read the instructions listed on this page, make sure you understand them
-* 	Click and run the setup link for your respective version of Windows (32- or 64-bit)
-* 	On the Cygwin Installation Setup
-		- Click Next, make sure Install from Internet is selected, Click Next
-		- Set a directory for Cygwin (I recommend leaving this defaut. I also recommend installing for all users), Click Next.
-		- Set a local package directory (I once again recommend leaving this default), Click Next.
-		- Make sure Direct Connection is selected (unless you need to install by proxy for some strange reason), Click Next.
-		- Select an available Download Site (I recommend choosing a website that has "cygwin" somewhere in the URL), Click Next.
-		- **IMPORTANT** Here you need to make sure you understood the instructions for Cygwin installation listed in step 2.c. Cygwin does not come with Git or GCC in its default installation so you will have to manually select those packages to install.
-			* Make sure the All catagory says Default (if it says anything else, you can click the word to make it switch to something else. Do this until it says default), Click Next
+	- Go to cygwin.com
+ 	- Click Install Cygwin in the directory on the left
+        - **IMPORTANT** Read the instructions listed on this page, make sure you understand them
+        - Click and run the setup link for your respective version of Windows (32- or 64-bit)
+        - On the Cygwin Installation Setup
+		* Click Next, make sure Install from Internet is selected, Click Next
+		* Set a directory for Cygwin (I recommend leaving this defaut. I also recommend installing for all users), Click Next.
+		* Set a local package directory (I once again recommend leaving this default), Click Next.
+		* Make sure Direct Connection is selected (unless you need to install by proxy for some strange reason), Click Next.
+		* Select an available Download Site (I recommend choosing a website that has "cygwin" somewhere in the URL), Click Next.
+		* **IMPORTANT** Here you need to make sure you understood the instructions for Cygwin installation listed in step 2.c. Cygwin does not come with Git or GCC in its default installation so you will have to manually select those packages to install.
+			* Make sure the All category says Default (if it says anything else, you can click the word to make it switch to something else. Do this until it says default), Click Next
 			* The Cygwin Setup will then show you a list of packages which will need to be installed to in order to satisy the All default requirements, YOU ARE NOT DONE YET (you still need Git and GCC!), Click BACK
 			* Type "git" into the Search bar, DO NOT HIT ENTER, it will search for the term on its own. If you do hit enter, you will need to click BACK and start this step over again
 			* Change the Default settings for every catagory that is found EXCEPT FOR ALL to Install, Click Next. 
