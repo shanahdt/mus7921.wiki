@@ -31,9 +31,10 @@ Steps to installing Humdrum and Humextra on a windows computer
 3. Check for git and gcc
 	* Start Cygwin
 	* Type
-```shell
+``
 		which git
-```
+``
+
 	* The terminal should reply with the folder location of git which might be different for you but should be something like "usr/bin/git"
 	* If the terminal does not recognize git or cannot find git, you will need to go back to step 2 and reinstall Cygwin with only the git catagories selected as Install (ignore reinstalling All and gcc)
 	* Repeat step 3.a-b if necessary
