@@ -1,6 +1,6 @@
 To install Humdrum, see [this step-by-step instruction guide](http://www.humdrum.org/install/github/).
 
-If you're using Windows, see [Andrew's helpful tips on this]()
+If you're using Windows, see [Andrew's helpful tips on this](https://github.com/shanahdt/mus7921/wiki/Installing-Humdrum-on-Windows)
 Some useful commands for learning shell scripting include learning how to navigate your folder structure. First, find out where you are by *printing the working directory* with:
 
 ```shell
