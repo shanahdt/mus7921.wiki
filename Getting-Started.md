@@ -32,7 +32,7 @@ To navigate "up" a directory, simply type in
 
 ```shell
 cd..
-``
+```
 
 
 
