@@ -1,3 +1,3 @@
 - Week 1: Introduction and Installing
--- See [Getting Started](https://github.com/shanahdt/mus7921/wiki/Getting-Started)
+	- See [Getting Started](https://github.com/shanahdt/mus7921/wiki/Getting-Started)
 - Week 2: Early Approaches to Computational Musicology/Kern Notation
