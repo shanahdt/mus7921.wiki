@@ -1,1 +1,1 @@
-Installing
+To install Humdrum, see [this step-by-step instruction guide](http://www.humdrum.org/install/github/).
