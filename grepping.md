@@ -14,6 +14,6 @@ we can use the `*` operator.
 
 ### Useful options
 
-`grep -v`: allows for an inverse search
-`grep -h`: suppresses the filename
-`grep -l`: lists only the filename
+- `grep -v`: allows for an inverse search
+- `grep -h`: suppresses the filename
+- `grep -l`: lists only the filename
